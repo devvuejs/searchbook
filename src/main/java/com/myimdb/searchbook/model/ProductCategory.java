@@ -1,4 +1,12 @@
 package com.myimdb.searchbook.model;
 
-public class ProductCategory {
+import jakarta.persistence.Entity;
+import org.springframework.stereotype.Component;
+
+@Entity(name="category_db")
+@Component
+public class ProductCategory extends BaseModel {
+
+    String name;
+
 }
